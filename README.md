@@ -1,6 +1,7 @@
 # Good First Issues
 
-This is a list of JavaScript repositories with good first issues for newcomers to open source. Contributions are welcome!
+This is a curated list of JavaScript repositories that offer good first issues, aimed at helping newcomers get started with open source contributions. Contributions are welcome.
+
 
 This list gets updated every day at midnight.
 
